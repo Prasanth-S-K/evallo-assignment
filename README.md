@@ -51,7 +51,7 @@ QUICK START
 
 ---
 
-git clone <repository-url>
+git clone https://github.com/Prasanth-S-K/evallo-assignment.git
 cd hrms
 
 2. Backend Setup
